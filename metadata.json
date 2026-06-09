@@ -1,0 +1,6 @@
+{
+  "name": "자기소개 페이지",
+  "description": "김주빈의 세련된 자기소개 및 포트폴리오 웹사이트",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
